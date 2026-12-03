@@ -40,6 +40,7 @@ and the **number of discs** used along the spine.
   - https://inkwellpress.com
   - https://kellofaplan.com
   - https://laureldenise.com/collections/discbound
+  - https://www.layersofleroi.com/collections/discbound-planner-covers
   - https://www.liveloveposh.com/collections/planner-accessories-1
   - https://myndology.com
   - https://notiq.com/collections/discbound-planners
